@@ -1,0 +1,56 @@
+{
+  "vpn": {
+    "protocol": "wireguard",
+    "default_region": "germany",
+    "servers": {
+      "germany": [
+        {
+          "name": "Frankfurt-1",
+          "host": "vpn-frankfurt-1.example.com",
+          "ip": "185.123.45.67",
+          "port": 51820,
+          "public_key": "hiQ30kzVkvzgyMBpG4ZbJOdV+kzSgaLo1CBZNe6HRVA=",
+          "endpoint": "185.123.45.67:51820",
+          "allowed_ips": "0.0.0.0/0",
+          "dns": [
+            "1.1.1.1",
+            "1.0.0.1"
+          ]
+        },
+        {
+          "name": "Berlin-1",
+          "host": "vpn-berlin-1.example.com",
+          "ip": "185.123.45.68",
+          "port": 51820,
+          "public_key": "dEe1BwIOSTCbDZ3okQjUAu8BRPvsSJPEza1t1/hzdAQ=",
+          "endpoint": "185.123.45.68:51820",
+          "allowed_ips": "0.0.0.0/0",
+          "dns": [
+            "1.1.1.1",
+            "1.0.0.1"
+          ]
+        },
+        {
+          "name": "Munich-1",
+          "host": "vpn-munich-1.example.com",
+          "ip": "185.123.45.69",
+          "port": 51820,
+          "public_key": "D/Ady2xwUEmaI1SGpZThl52uQIT1WoXV/9ZFBn0SuTA=",
+          "endpoint": "185.123.45.69:51820",
+          "allowed_ips": "0.0.0.0/0",
+          "dns": [
+            "1.1.1.1",
+            "1.0.0.1"
+          ]
+        }
+      ]
+    },
+    "keepalive": 25,
+    "mtu": 1420
+  },
+  "security": {
+    "encryption": "AES-256-GCM",
+    "handshake": "ECDH",
+    "key_exchange": "Curve25519"
+  }
+}

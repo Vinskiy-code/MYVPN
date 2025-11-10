@@ -1,0 +1,14 @@
+{
+  "Frankfurt-1": {
+    "private_key": "qOfZMYQKxxjr2ONy4TT/QvjiNWox6wZ/bFu2NmWvL18=",
+    "public_key": "hiQ30kzVkvzgyMBpG4ZbJOdV+kzSgaLo1CBZNe6HRVA="
+  },
+  "Berlin-1": {
+    "private_key": "sCKFPRpQdAwVVJ+fcO4TAMAdvwPYck8mbiBwq/23rnE=",
+    "public_key": "dEe1BwIOSTCbDZ3okQjUAu8BRPvsSJPEza1t1/hzdAQ="
+  },
+  "Munich-1": {
+    "private_key": "IFBxXlANdp3Dlks7RVPINWp+aUeULM92rNMeMKeEI2E=",
+    "public_key": "D/Ady2xwUEmaI1SGpZThl52uQIT1WoXV/9ZFBn0SuTA="
+  }
+}
